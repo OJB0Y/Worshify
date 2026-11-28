@@ -1782,6 +1782,72 @@ const playlist = [
     src: "songs/SpotiDownloader.com - Asi Es Tu Amor - Vaes.mp3",
     cover: getMp3Art("songs/SpotiDownloader.com - Asi Es Tu Amor - Vaes.mp3"),
     video: "videos/Vaes4.mp4",
+  },
+  {
+    title: "Alabanzas Al Rey", //335
+    artist: "Marcela Gandera",
+    src: "songs/Alabanzas Al Rey_spotdown.org.mp3",
+    cover: getMp3Art("songs/Alabanzas Al Rey_spotdown.org.mp3"),
+  },
+  {
+    title: "¿Qué Dirías?", //336
+    artist: "Adrian Roberto",
+    src: "songs/¿Qué Dirías__spotdown.org.mp3",
+    cover: getMp3Art("songs/¿Qué Dirías__spotdown.org.mp3"),
+  },
+  {
+    title: "El Regalo Celestial", //337
+    artist: "Yoly Rodriguez",
+    src: "songs/El Regalo Celestial_spotdown.org.mp3",
+    cover: getMp3Art("songs/El Regalo Celestial_spotdown.org.mp3"),
+  },
+  {
+    title: "En Un Establo", //338
+    artist: "Pecos Romera",
+    src: "songs/En Un Establo_spotdown.org.mp3",
+    cover: getMp3Art("songs/En Un Establo_spotdown.org.mp3"),
+  },
+  {
+    title: "Gloria En Las Alturas", //339
+    artist: "Abel Zavala",
+    src: "songs/Gloria En Las Alturas_spotdown.org.mp3",
+    cover: getMp3Art("songs/Gloria En Las Alturas_spotdown.org.mp3"),
+  },
+  {
+    title: "Dios Con Nosotros", //340
+    artist: "Damaris Fraire",
+    src: "songs/Dios Con Nosotros_spotdown.org.mp3",
+    cover: getMp3Art("songs/Dios Con Nosotros_spotdown.org.mp3"),
+  },
+  {
+    title: "Solo Tú", //341
+    artist: "Lily Goodman",
+    src: "songs/Solo Tú_spotdown.org.mp3",
+    cover: getMp3Art("songs/Solo Tú_spotdown.org.mp3"),
+  },
+  {
+    title: "Nadie Se Lo Imaginó", //342
+    artist: "Jesus Adrian Romero",
+    src: "songs/Nadie Se Lo Imaginó_spotdown.org.mp3",
+    cover: getMp3Art("songs/Nadie Se Lo Imaginó_spotdown.org.mp3"),
+  },
+  {
+    title: "María", //343
+    artist: "Yoly Rodriguez",
+    src: "songs/María_spotdown.org.mp3",
+    cover: getMp3Art("songs/María_spotdown.org.mp3"),
+  },
+  {
+    title: "Hoy Es Navidad", //344
+    artist: "Natalie Blanco",
+    src: "songs/Hoy Es Navidad_spotdown.org.mp3",
+    cover: getMp3Art("songs/Hoy Es Navidad_spotdown.org.mp3"),
+  },
+  {
+    title: "Mi Regalo", //345
+    artist: "Gadiel Espinoza",
+    src: "songs/Mi Regalo_spotdown.org.mp3",
+    cover: getMp3Art("songs/Mi Regalo_spotdown.org.mp3"),
   },/*
   {
     title: "", //3##
@@ -1797,6 +1863,7 @@ const playlistOrder = {
   LikedSongs: [193, 187, 183, 180, 179, 172, 173, 172, 171, 169, 170, 157, 158, 146, 134, 129, 7, 6, 9, 30, 5, 12, 29, 2, 16, 76, 23, 20, 123, 124, 101, 12, 114, 115, 19, 98, 103, 96, 76, 101, 135, 100],
   Quinceanera: [316, 317],
   AcciondeGracias: [53, 55, 318, 319, 320, 321, 177],
+  "Navidad con Vástago": [335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345],
   Worship: [313, 314, 315, 312, 311, 308, 309, 310, 244, 245, 246, 96, 216, 215, 213, 214, 206, 207, 208, 193, 203, 202, 201, 200, 199, 198, 197, 196, 195, 194, 62, 53, 145, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 154, 59, 56, 14, 51, 66, 89, 15, 111, 110, 136, 144, 137, 138, 139, 155, 134, 112, 133, 16, 123, 143, 142, 141, 140, 84, 2, 7, 3, 4, 8, 9, 72, 116, 117, 118, 119, 120, 121, 10, 17, 18, 19, 20, 1, 0, 12, 23, 24, 26, 27, 28, 29, 30, 32, 33, 34, 35, 37, 38, 40, 41, 44, 46, 49, 50, 54, 55, 57, 61, 63, 70, 71, 73, 74, 81, 85, 86],
   Voceros: [110, 123, 5, 172, 179, 180, 171, 134, 6, 7, 124, 136, 143, 144, 142, 141, 140, 137, 138, 139, 155, 125, 126, 127, 128, 8, 10, 14, 19, 20, 21, 11, 22, 23, 29, 12, 30, 31, 48, 64, 13, 65, 75],
   MUSIKO: [322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 318, 237, 238, 239, 240, 242, 236, 234, 219, 92, 218, 217, 216, 207, 78, 204, 193, 169, 170, 146, 113, 101, 136, 143, 142, 137, 138, 139, 130, 145, 174, 102, 103, 106, 107, 96, 114, 115, 97, 98, 90, 77, 79, 5, 6, 122, 131, 132, 173, 147, 104, 184, 185, 186],
@@ -1820,6 +1887,7 @@ const playlistHex = {
   ROADTRIP: getSongColors("images/ROADTRIP.png").then(colors => colors.dark),
   Quinceanera: getSongColors("images/Quinceañera.png").then(colors => colors.dark),
   AcciondeGracias: getSongColors("images/Auguest.png").then(colors => colors.dark),
+  "Navidad con Vástago": getSongColors("images/Cover of Navidad Con Vástago by Various Artists.jpg").then(colors => colors.dark),
 };
 
 const playlistEndHex = {
@@ -1833,6 +1901,7 @@ const playlistEndHex = {
   ROADTRIP: getPlaylistEndHex("images/ROADTRIP.png"),
   Quinceanera: getPlaylistEndHex("images/Quinceañera.png"),
   AcciondeGracias: getPlaylistEndHex("images/Auguest.png"),
+  "Navidad con Vástago": getPlaylistEndHex("images/Cover of Navidad Con Vástago by Various Artists.jpg"),
 };
 
 async function getPlaylistEndHex(imageUrl) {
